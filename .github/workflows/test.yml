@@ -20,7 +20,7 @@ jobs:
       - name: "Lint: credentials"
         run: npx secretlint "**/*"
       - name: "Lint: text (prose)"
-        uses: errata-ai/vale-action@v2
+        uses: errata-ai/vale-action@v3
         with:
           files: >
             ["README.md", "docs/CONTRIBUTING.md", "docs/SECURITY.md",
